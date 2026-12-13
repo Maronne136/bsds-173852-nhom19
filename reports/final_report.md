@@ -90,7 +90,7 @@ Khác với [2] và [3], nhóm dùng mức 0 đến dưới 1 giờ làm chuẩn
 
 Người đã từng bị đột quỵ có thể thay đổi việc làm hoặc giờ ngủ. Sai số nhớ lại, bệnh chưa được phát hiện và thiếu thông tin có thể làm thay đổi ước lượng. Phép bù dựa trên giả định thiếu ngẫu nhiên có điều kiện, chưa giải quyết được trường hợp xác suất thiếu còn phụ thuộc giá trị không quan sát. Kết quả không tự động áp dụng cho người Việt Nam. Nghiên cứu theo dõi cần đo giấc ngủ trước biến cố và xác minh đột quỵ bằng hồ sơ lâm sàng.
 
-Dữ liệu chỉ dùng cho phân tích thống kê. Không công bố hồ sơ cấp người và không sử dụng mô hình để sàng lọc cá nhân. Xem [đạo đức](../docs/07_ETHICAL_REVIEW_TEMPLATE.md), [khai báo AI](../docs/AI_USAGE_DECLARATION.md) và [sổ bằng chứng](../claims/claim_register.csv).
+Dữ liệu chỉ dùng cho phân tích thống kê. Không công bố hồ sơ cấp người và không sử dụng mô hình để sàng lọc cá nhân. Nhóm sử dụng xen kẽ NotebookLM, Gemini, ChatGPT và Claude từ khâu xây dựng câu hỏi đến phân tích và viết báo cáo. Codex hỗ trợ chuẩn hóa kho mã, chạy lại phân tích và kiểm tra kết quả. Xem [đạo đức](../docs/07_ETHICAL_REVIEW_TEMPLATE.md), [khai báo AI](../docs/AI_USAGE_DECLARATION.md) và [sổ bằng chứng](../claims/claim_register.csv).
 
 ## Tài liệu tham khảo
 

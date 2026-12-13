@@ -8,7 +8,7 @@ Ngày 13/12/2026, tìm có mục tiêu trên web giới hạn ở PubMed với N
 
 **Công cụ AI đã dùng** (công cụ, mục đích; ghi vào prompts/)
 
-ChatGPT/Codex hỗ trợ tìm bản ghi, đọc PDF và đối chiếu số liệu. Xem [nhật ký](../prompts/PROMPT_LOG.md).
+Nhóm dùng xen kẽ Google NotebookLM, Gemini, ChatGPT và Claude để đọc ba bài, so sánh phương pháp, kết quả và xác định khoảng trống. Khi chuẩn hóa hồ sơ, nhóm dùng thêm Codex để tìm bản ghi PubMed và đối chiếu PDF với bảng số liệu. Sáu câu hỏi gốc còn lưu được trích tại mục A của [nhật ký](../prompts/PROMPT_LOG.md).
 
 **Cách kiểm chứng trích dẫn** (đối chiếu thủ công tác giả, năm, DOI, số liệu gốc)
 
