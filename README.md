@@ -2,7 +2,7 @@
 
 **NHANES 2017 – tháng 3/2020 · Lớp 173852 · Nhóm 19 · M4**
 
-[Báo cáo nghiên cứu](reports/final_report.md) · [Kế hoạch phân tích](docs/05_STATISTICAL_ANALYSIS_PLAN.md) · [Bảng bằng chứng](claims/claim_register.csv) · [Hồ sơ tiến độ](reports/progress/STATUS.md)
+[Báo cáo Word](reports/Nhom_19_Bao_cao_ngu_bu_cuoi_tuan_va_dot_quy.docx) · [Báo cáo Markdown](reports/final_report.md) · [Kế hoạch phân tích](docs/05_STATISTICAL_ANALYSIS_PLAN.md) · [Bảng bằng chứng](claims/claim_register.csv) · [Hồ sơ tiến độ](reports/progress/STATUS.md)
 
 | Thư mục | Nội dung |
 |---|---|
