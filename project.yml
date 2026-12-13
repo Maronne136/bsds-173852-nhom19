@@ -4,7 +4,7 @@ members:
   - id: TV1
     github: "Maronne136"
   - id: TV2
-    github: ""
+    github: "dang100nguyen-lab"
 chapters: []
 data_type: open
 sharing: private
