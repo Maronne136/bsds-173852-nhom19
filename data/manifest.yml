@@ -1,7 +1,56 @@
-datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
+datasets:
+- file: data/raw/P_DEMO.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_MCQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_MCQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_SLQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SLQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_BMX.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BMX.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_BPQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_DIQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DIQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_OCQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_OCQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_SMQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SMQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_ALQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_ALQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/raw/P_PAQ.xpt
+  source: https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_PAQ.xpt
+  license: NCHS Data User Agreement, public-use
+  redistributable: false
+  synthetic: false
+- file: data/processed/wcs.csv
+  source: Tổng hợp từ NHANES 2017–3/2020, src/clean.py
+  license: NCHS Data User Agreement, chỉ dùng cho thống kê
+  redistributable: false
+  synthetic: false

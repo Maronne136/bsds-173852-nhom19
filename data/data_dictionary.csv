@@ -1,1 +1,4 @@
 file,column,description,type,unit,valid_range
+data/processed/wcs.csv,wcs_cat,Chênh lệch giờ ngủ cuối tuần so với ngày thường,ordinal,giờ,neg <0 / ref [0 đến 1) / mid [1 đến 2) / high ≥2
+data/processed/wcs.csv,size,Số người đủ dữ liệu của từng nhóm,integer,người,0 đến 6661
+data/processed/wcs.csv,sum,Số người báo từng đột quỵ,integer,người,0 đến size
