@@ -1,1 +1,23 @@
-claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
+claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer,review_status
+C01,Mẫu đầy đủ có 6.661 người và 323 ca,reports/tables/chon_mau.csv,"8.313 đủ tiêu chuẩn, loại thêm 1.652",,TV1,TV2,Chờ kiểm tra chéo
+C02,Nhóm WCS từ 1 đến dưới 2 giờ có 27 ca,reports/tables/so_ca.csv,27 trên 1.187 người,,TV1,TV2,Chờ kiểm tra chéo
+C03,Tỷ lệ có trọng số thấp nhất ở nhóm mid,reports/tables/mo_ta.csv,"1,36% (0,51–2,20) so với ref 4,96% (4,08–5,83)",,TV1,TV2,Chờ kiểm tra chéo
+C04,Tuổi trung bình nhóm mid thấp hơn ref,reports/tables/mo_ta.csv,"45,03 so với 53,31 tuổi",,TV1,TV2,Chờ kiểm tra chéo
+C05,KTC ba OR của WCS đều chứa 1 trong mô hình 2,reports/tables/he_so_day_du.csv,"neg 1,10 (0,65–1,86), mid 0,59 (0,32–1,12), high 1,02 (0,59–1,76)",,TV1,TV2,Chờ kiểm tra chéo
+C06,Chưa đủ bằng chứng về khác biệt chung sau hiệu chỉnh,reports/tables/wald.csv,"F(3,25) = 1,201",0.329623,TV1,TV2,Chờ kiểm tra chéo
+C07,Thêm SJL rồi thêm bệnh nền ít làm đổi OR của mid,reports/tables/he_so_day_du.csv,"OR lần lượt 0,592 / 0,594 / 0,591",,TV1,TV2,Chờ kiểm tra chéo
+C08,Giảm bậc tự do làm rộng KTC,reports/tables/bac_tu_do_M2.csv,"3 bậc tự do, OR 0,59 (0,22–1,57)",0.441832,TV1,TV2,Chờ kiểm tra chéo
+C09,Thu nhập thiếu nhiều nhất trong các biến điều chỉnh,reports/tables/thieu_bien.csv,"1.138/8.313, 13,69%",,TV1,TV2,Chờ kiểm tra chéo
+C10,Bù thiếu cho kết quả tương thích với phân tích chính,reports/tables/imputation_or.csv,"OR 0,64 (0,38–1,07), 417 ca trên 8.313",0.087400,TV1,TV2,Chờ kiểm tra chéo
+C11,Kiểm định D1 sau bù thiếu chưa bác bỏ H0,reports/tables/imputation_wald.csv,"F = 2,046 trên 30 bộ bù",0.135194,TV1,TV2,Chờ kiểm tra chéo
+C12,Làm tròn hoặc giới hạn thời lượng không thay đổi kết luận,reports/tables/do_nhay.csv,"OR 0,60 (0,32–1,12) và 0,61 (0,32–1,17)",,TV1,TV2,Chờ kiểm tra chéo
+C13,Các mô hình đều hội tụ,reports/tables/chan_doan.csv,"24 tầng, 49 cụm, hạng 22/23/25",,TV1,TV2,Chờ kiểm tra chéo
+C14,Chưa thấy đa cộng tuyến lớn qua VIF,reports/tables/vif.csv,"VIF cao nhất 1,704",,TV1,TV2,Chờ kiểm tra chéo
+C15,Hệ số WCS và SJL khớp khi tính bằng Python,reports/tables/doi_chieu_M2.csv,Chênh lệch hệ số tuyệt đối dưới 1e-8,,TV1,TV2,Chờ kiểm tra chéo
+C16,Khả năng phân biệt nội bộ của toàn mô hình,reports/tables/validation.csv,"AUC 0,814 (0,787–0,841), Brier 0,0322 (0,0275–0,0367)",,TV1,TV2,Chờ kiểm tra chéo
+C17,AUC thấp hơn ở nhóm từ 60 tuổi,reports/tables/validation.csv,"0,657 (0,619–0,699) so với 0,818 (0,765–0,859)",,TV1,TV2,Chờ kiểm tra chéo
+C18,Nhóm xác suất cao nhất có mức trung bình ước tính lớn hơn quan sát,reports/tables/calibration.csv,"13,93% so với 12,89% (10,76–14,99)",,TV1,TV2,Chờ kiểm tra chéo
+C19,Tỷ lệ giữ lại khác nhau giữa các nhóm giới và tuổi,reports/tables/coverage.csv,"Nữ từ 60 tuổi 78,0%, nam 20–59 tuổi 81,2%",,TV1,TV2,Chờ kiểm tra chéo
+C20,WCS và SJL có tương quan dương,reports/tables/tuong_quan.csv,"Hệ số có trọng số 0,405",,TV1,TV2,Chờ kiểm tra chéo
+C21,Các nghiên cứu chọn nhóm tham chiếu khác nhau,docs/03_LITERATURE_REVIEW_TEMPLATE.md,"Fei và Jian, bảng đối chiếu bài gốc",,TV1,TV2,Chờ kiểm tra chéo
+C22,Thiết kế không xác định được trình tự thời gian,docs/01_CLINICAL_QUESTION_TEMPLATE.md,"Tiền sử đối chiếu với giấc ngủ hiện tại, bằng chứng cắt ngang",,TV1,TV2,Chờ kiểm tra chéo

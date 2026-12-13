@@ -1,11 +1,8 @@
 # Khai báo sử dụng AI
 
-> Ví dụ đã điền: [AI_USAGE_DECLARATION.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/AI_USAGE_DECLARATION.md)
-
-Nếu không dùng, thay toàn bộ bảng bằng câu: "Không sử dụng công cụ AI tạo sinh khi thực hiện bài nộp này."
-
-| Công cụ và phiên bản | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Sai sót đã phát hiện |
+| Công cụ và phiên bản | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Sai sót hoặc giới hạn |
 |---|---|---|---|---|---|
-| [ĐIỀN M1: công cụ] | [ĐIỀN M1: ngày] | [ĐIỀN M1: mục đích] | [ĐIỀN M1: phần] | [ĐIỀN M1: kiểm chứng] | [ĐIỀN M1: sai sót] |
+| OpenAI Codex, GPT-6 | 13/12/2026 | Đọc hướng dẫn, đề xuất kế hoạch và chuẩn hóa nghiên cứu đã có | README, biểu mẫu, tuyên bố, tiến độ và báo cáo Markdown | Đối chiếu mẫu chính thức, PDF gốc, PubMed, sổ mã CDC. Cần thành viên xác nhận thủ công | Đề xuất ban đầu về học máy vượt phạm vi đề cương, đã loại |
+| OpenAI Codex, GPT-6 | 13/12/2026 | Viết mã ghép XPT, chuyển quy trình sang notebook, chạy lại R, thêm đánh giá theo cụm | data, src, notebooks, bảng và hình | Đối chiếu bản cũ, kiểm tra số lượng từng bước, tính lại hệ số bằng Python | Bản đọc XPT đầu tiên giữ nhầm trọng số bằng 0. Đã sửa và ghi trong biểu mẫu 08 |
 
-Chúng tôi chịu trách nhiệm hoàn toàn về bài nộp. Không đưa dữ liệu nhận diện được hoặc dữ liệu hạn chế truy cập vào công cụ AI.
+Các kiểm tra bằng phần mềm không thay cho việc hai thành viên đọc và chịu trách nhiệm về bài nộp. Khai báo này bao quát phiên chuẩn hóa hiện tại. Việc dùng công cụ khác trước phiên này, nếu có, cần nhóm bổ sung từ lịch sử thực tế. Không đưa hồ sơ cá nhân vào prompt hay vào kho. Xem [nhật ký](../prompts/PROMPT_LOG.md).

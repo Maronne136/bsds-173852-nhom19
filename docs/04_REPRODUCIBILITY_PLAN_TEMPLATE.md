@@ -1,47 +1,29 @@
 # 04. Kế hoạch tái lập
 
-> Ví dụ đã điền: [04_REPRODUCIBILITY_PLAN_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/04_REPRODUCIBILITY_PLAN_TEMPLATE.md)
-
-| Mục đích | Bảo đảm người khác chạy lại được từ dữ liệu thô |
-|---|---|
-| Chuẩn đầu ra | CLO6 |
-| Hạn | Kế hoạch M2; cập nhật M3 |
-
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
-
 ## Quản lý
 
 **Quy ước nhánh và commit** (theo CONTRIBUTING hoặc quy ước riêng)
 
-[ĐIỀN M2: quy ước nhánh và commit]
+Kho riêng tư từ mẫu fossbk-spec. Với hai người, hướng dẫn CONTRIBUTING cho phép cập nhật main. Tách thay đổi theo phân tích, tài liệu và kiểm tra. Khi chỉnh sửa sau rà soát, dùng nhánh review/<chủ-đề> và ghi thay đổi trước khi gộp.
 
 **Môi trường** (phiên bản Python, tệp khoá phiên bản)
 
-[ĐIỀN M2: môi trường]
+Python 3.12.16 và [các phiên bản đã dùng](../requirements.txt). Bản đầy đủ dùng R 4.6.2, survey 4.5, mice 3.20.0, mitml 0.4-5. [Môi trường R](../reports/tables/phien_ban_MI.txt) ghi thư viện phụ thuộc.
 
 **Từ điển dữ liệu** (vị trí và người cập nhật; xem data/data_dictionary.csv)
 
-[ĐIỀN M2: từ điển dữ liệu]
+TV1 phụ trách mã, TV2 dự kiến rà soát [từ điển CSV](../data/data_dictionary.csv) và [biến phân tích](../data/variables.md). Mỗi thay đổi cột phải cập nhật cả manifest.
 
 ## Thực thi
 
 **Trình tự chạy** (lệnh và notebook theo thứ tự)
 
-[ĐIỀN M2: trình tự chạy]
+Xem [README](../README.md). Sau setup và data, chạy analysis theo thứ tự 01 làm sạch, 02 mô tả, 03 suy luận. Chế độ mặc định tính lại M2 bằng Python và đọc bảng R kèm theo. NHANES_FULL=1 tính lại cả 30 bộ bù trước khi đối chiếu.
 
 **Hạt giống ngẫu nhiên** (mặc định 42)
 
-[ĐIỀN M2: hạt giống ngẫu nhiên]
+42 cho phân chia cụm và bootstrap. Giữ 20261210 cho mice để so sánh được với bản phân tích gốc. Không chọn seed theo p.
 
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
-[ĐIỀN M3: kết quả chạy lại trên máy sạch]
-
-## Tiêu chí đạt
-
-- Chạy lại được trên môi trường mới; nhóm từ 2 người thì do người không viết mã thực hiện.
-
-## Lỗi thường gặp
-
-- Sửa dữ liệu bằng tay ngoài mã.
-- Đường dẫn tuyệt đối trên máy cá nhân.
+Ngày 13/12/2026, Codex chạy lại từ XPT và đối chiếu với bản do nhóm cung cấp. Dòng phân tích khớp sau sắp SEQN. Sai khác tuyệt đối hệ số WCS và SJL dưới 10⁻⁸, sai khác SE dưới 0,000002. Đây là kiểm tra bằng phần mềm. Chưa có xác nhận chạy trên máy thứ hai bởi thành viên độc lập.
