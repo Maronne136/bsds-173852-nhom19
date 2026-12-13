@@ -86,7 +86,7 @@ Các câu dưới đây được soạn lại ngày 13/12/2026 theo cách đặt
 
 > ví dụ ngày thường tôi ngủ từ 23h đến 6h sáng, cuối tuần từ 0h đến 8h thì WCS và SJL tính như nào? tính tay trước cho tôi xem rồi mới viết code, chú ý đoạn qua 12h đêm
 
-**Đối chiếu** — Kết quả kiểm tra tay là 7 và 8 giờ ngủ, WCS 1 giờ, SJL 1,5 giờ. Xem [Cách tính](../src/clean.py).
+**Đối chiếu** — Kết quả kiểm tra tay là 7 và 8 giờ ngủ, WCS 1 giờ, SJL 1,5 giờ. Xem [Cách tính](../notebooks/python/clean.py).
 
 ### B05 · So cách phân nhóm
 
@@ -104,7 +104,7 @@ Các câu dưới đây được soạn lại ngày 13/12/2026 theo cách đặt
 
 > trong dữ liệu có trọng số phỏng vấn và trọng số khám, tôi có dùng BMI thì lấy cái nào? tầng và cụm dùng ở bước nào, nếu chỉ cho trọng số vào logistic thì đã đủ chưa?
 
-**Đối chiếu** — Kiểm tra WTMECPRP, SDMVSTRA, SDMVPSU và số bậc tự do thiết kế. Xem [Mã R](../src/R/02_logistic.R).
+**Đối chiếu** — Kiểm tra WTMECPRP, SDMVSTRA, SDMVPSU và số bậc tự do thiết kế. Xem [Mã R](../notebooks/R/02_logistic.R).
 
 ### B08 · So mô hình
 

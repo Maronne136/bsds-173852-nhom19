@@ -50,7 +50,7 @@ datasets:
   redistributable: false
   synthetic: false
 - file: data/processed/wcs.csv
-  source: Tổng hợp từ NHANES 2017–3/2020, src/clean.py
+  source: Tổng hợp từ NHANES 2017–3/2020, notebooks/python/clean.py
   license: NCHS Data User Agreement, chỉ dùng cho thống kê
   redistributable: false
   synthetic: false

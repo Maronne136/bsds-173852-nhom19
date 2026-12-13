@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""python scripts/run_pipeline.py data | analysis"""
+"""python notebooks/python/run_pipeline.py data | analysis"""
 import subprocess, sys
 from pathlib import Path
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 for stream in (sys.stdout, sys.stderr):
     stream.reconfigure(encoding="utf-8", errors="replace")
 if sys.argv[1] == "data":

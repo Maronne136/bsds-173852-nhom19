@@ -4,6 +4,16 @@
 
 [Báo cáo nghiên cứu](reports/final_report.md) · [Kế hoạch phân tích](docs/05_STATISTICAL_ANALYSIS_PLAN.md) · [Bảng bằng chứng](claims/claim_register.csv) · [Hồ sơ tiến độ](reports/progress/STATUS.md)
 
+| Thư mục | Nội dung |
+|---|---|
+| [docs](docs/) | Tám biểu mẫu, khai báo AI, phân công và giấy phép gốc |
+| [data](data/) | Mã tải dữ liệu, dữ liệu tổng hợp đã làm sạch, từ điển biến và nguồn |
+| [notebooks](notebooks/) | Ba notebook theo thứ tự 01–03 và mã Python, R đi kèm |
+| [prompts](prompts/PROMPT_LOG.md) | Câu hỏi gốc, ví dụ diễn đạt lại và nhật ký phiên Codex |
+| [claims](claims/claim_register.csv) | 22 kết luận và đường dẫn đến bằng chứng |
+| [reports](reports/) | Báo cáo, bảng, hình, [tình huống thảo luận](reports/CASE_STUDY.md), tiến độ và thư mục slide |
+| [releases](releases/) | [Ghi chú phiên bản](releases/v1.0.0.md) và gói mã nguồn |
+
 ## 1. Mục tiêu nghiên cứu
 
 Ở người từ 20 tuổi, odds có tiền sử đột quỵ có khác nhau theo mức ngủ bù cuối tuần (WCS) sau khi xét thời lượng ngủ ngày làm việc, độ lệch giờ ngủ (SJL) và yếu tố gây nhiễu không?
@@ -28,7 +38,7 @@ Chỉ sử dụng cho thống kê theo [NCHS Data User Agreement](https://www.cd
 
 ## 4. Cài đặt và thực thi
 
-Cần Git, Python 3.12 hoặc 3.13 và Internet ở lần tải đầu. Chạy tại thư mục có `run.py`. Trên máy dùng `python3` hoặc `py -3.12`, thay tên lệnh `python` tương ứng.
+Chạy kiểm tra tại máy bằng các lệnh dưới đây. Cần Git, Python 3.12 hoặc 3.13 và Internet ở lần tải đầu. Chạy tại thư mục có `run.py`. Trên máy dùng `python3` hoặc `py -3.12`, thay tên lệnh `python` tương ứng.
 
 ```bash
 python run.py setup
@@ -49,10 +59,10 @@ Remove-Item Env:NHANES_FULL
 python run.py check M4
 ```
 
-Trên Linux/macOS dùng `NHANES_FULL=1 python run.py analysis`. Chế độ đầy đủ tính lại 30 bộ bù và có thể mất vài phút. Hạt giống phân nhóm 42, bù thiếu 20261210. Kiểm tra công cụ bằng `python run.py test`. Xem [kế hoạch tái lập](docs/04_REPRODUCIBILITY_PLAN_TEMPLATE.md).
+Trên Linux/macOS dùng `NHANES_FULL=1 python run.py analysis`. Chế độ đầy đủ tính lại 30 bộ bù và có thể mất vài phút. Hạt giống phân nhóm 42, bù thiếu 20261210. Kiểm tra cấu trúc, liên kết và số liệu bằng `python run.py test`. Xem [kế hoạch tái lập](docs/04_REPRODUCIBILITY_PLAN_TEMPLATE.md).
 
 ## 5. Giới hạn của nghiên cứu
 
 Giờ ngủ hiện tại có thể đã thay đổi sau đột quỵ. Dữ liệu tự báo cáo, loại người thiếu thông tin và số ca ít ở vài nhóm làm hạn chế diễn giải. Mô hình không xác định tác dụng phòng ngừa hay nguy cơ tương lai. Kiểm tra độc lập của thành viên còn lại và kê khai đóng góp được theo dõi trong [bản phân công](docs/CONTRIBUTIONS.md).
 
-Dự án sử dụng [mẫu học phần BSDS](https://github.com/fossbk-spec/bsds-project-template) của fossbk-spec. Xem [giấy phép](LICENSE_NOTES.md), [khai báo AI](docs/AI_USAGE_DECLARATION.md) và [nhật ký](prompts/PROMPT_LOG.md).
+Dự án sử dụng [mẫu học phần BSDS](https://github.com/fossbk-spec/bsds-project-template) của fossbk-spec. Nhóm đã điều chỉnh cấu trúc và nội dung cho NHANES. Mã của mẫu dùng [MIT](docs/LICENSE), biểu mẫu gốc dùng [CC BY 4.0](docs/LICENSE-docs). Giấy phép của mẫu không thay thế điều khoản của CDC. Xem [khai báo AI](docs/AI_USAGE_DECLARATION.md) và [nhật ký](prompts/PROMPT_LOG.md).

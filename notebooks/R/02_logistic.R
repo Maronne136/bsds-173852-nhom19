@@ -1,4 +1,4 @@
-# Run: Rscript 02_logistic.R (survey, mice). Inputs from src/clean.py.
+# Run: Rscript 02_logistic.R (survey, mice). Inputs from notebooks/python/clean.py.
 arg <- grep("^--file=", commandArgs(), value=TRUE)
 if (sys.nframe()==0) setwd(dirname(normalizePath(sub("^--file=", "", arg))))
 .libPaths(c(file.path(getwd(), ".Rlib"), .libPaths()))

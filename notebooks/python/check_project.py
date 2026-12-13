@@ -177,14 +177,14 @@ def check_sensitive(root, ms):
         if p.stat().st_size > MAX_BYTES:
             errors.append(f"{rel}: tệp lớn hơn 5 MB")
             continue
-        if rel in ("LICENSE", "LICENSE-docs") or rel.startswith("tests/"):
+        if rel in ("docs/LICENSE", "docs/LICENSE-docs"):
             continue
         try:
             text = p.read_text(encoding="utf-8")
         except UnicodeDecodeError:
             continue
         errors += [f"{rel}:{line}: nghi có {name}" for name, line in scan_text(text)]
-    return result(errors, "chỉ là quét theo mẫu, không chứng minh dữ liệu đã ẩn danh; không quét tests/, tệp nhị phân, lịch sử Git")
+    return result(errors, "chỉ là quét theo mẫu, không chứng minh dữ liệu đã ẩn danh; không quét tệp nhị phân, lịch sử Git")
 
 
 def table_rows(text):
@@ -217,7 +217,7 @@ def check_notebooks(root, ms, skip=False):
         import nbformat
         from nbclient import NotebookClient
     except ImportError:
-        return SKIP, ["chưa cài nbformat, nbclient (chạy make setup)"]
+        return SKIP, ["chưa cài nbformat, nbclient (chạy python run.py setup)"]
     books = sorted((root / "notebooks").glob("*.ipynb"))
     if not books:
         return FAIL, ["không có notebook"]
@@ -242,13 +242,13 @@ CHECKS = ["1. Cấu trúc và biểu mẫu", "2. README đủ 5 mục", "3. Từ
 
 
 FIXES = [
-    "mở tệp được nêu, tìm [ĐIỀN và thay cả cụm trong ngoặc vuông; xem docs/milestones/",
+    "mở tệp được nêu, tìm [ĐIỀN và thay cả cụm trong ngoặc vuông; xem README.md",
     "giữ đủ 5 tiêu đề trong README: Mục tiêu, Mô tả dữ liệu, Quy trình, Cài đặt, Giới hạn",
     "đặt CSV sạch trong data/processed/, mô tả mọi cột ở data/data_dictionary.csv, khai tệp ở data/manifest.yml",
     "thêm dòng vào claims/claim_register.csv; xem claims/README.md",
     "ghi DOI vào docs/03 hoặc reports/final_report.md; thử mở https://doi.org/<DOI>",
-    "xoá thông tin nêu trên; khoá bí mật phải thu hồi trước; xem docs/FAQ.md",
-    "điền docs/AI_USAGE_DECLARATION.md và prompts/PROMPT_LOG.md; không dùng AI thì ghi câu mẫu, xem docs/milestones/M1.md",
+    "xoá thông tin nêu trên; khoá bí mật phải thu hồi trước; xem README.md",
+    "điền docs/AI_USAGE_DECLARATION.md và prompts/PROMPT_LOG.md; không dùng AI thì ghi câu mẫu, xem prompts/PROMPT_LOG.md",
     "chạy python run.py setup, python run.py data, rồi sửa ô mã báo lỗi",
 ]
 

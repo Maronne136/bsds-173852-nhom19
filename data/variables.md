@@ -36,4 +36,4 @@ Bảng dưới mô tả đủ 29 cột của `data/raw/du_lieu_phan_tich.csv`. M
 
 Câu có/không thông thường dùng 1 có, 2 không ở nguồn. Từ chối, không biết và ngoài miền mã hợp lệ được đặt thiếu theo từng câu. Với giờ ngủ, xử lý riêng mã 77777 và 99999. Nhóm so sánh trong hồi quy là ref, 7to8, race 3 và edu 2. Biến nhị phân có mốc 0.
 
-Xem [mã hóa chi tiết](../src/clean.py), [từ điển bảng đã tổng hợp](data_dictionary.csv) và [sổ mã giấc ngủ](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SLQ.htm).
+Xem [mã hóa chi tiết](../notebooks/python/clean.py), [từ điển bảng đã tổng hợp](data_dictionary.csv) và [sổ mã giấc ngủ](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SLQ.htm).

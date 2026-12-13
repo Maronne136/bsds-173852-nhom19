@@ -4,7 +4,7 @@ import csv, datetime, json, subprocess, sys
 from pathlib import Path
 from check_project import FILES, LEVEL, PLACEHOLDER, current_milestone, read
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 for stream in (sys.stdout, sys.stderr):
     stream.reconfigure(encoding="utf-8", errors="replace")
 ms = current_milestone(root)

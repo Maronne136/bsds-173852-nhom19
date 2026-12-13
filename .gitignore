@@ -7,5 +7,5 @@ __pycache__/
 *.key
 *.pem
 data/raw/*
-!data/raw/.gitkeep
-export/
+*.xpt
+*.XPT

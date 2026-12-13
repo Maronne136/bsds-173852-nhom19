@@ -4,7 +4,7 @@
 
 **Quy ước nhánh và commit** (theo CONTRIBUTING hoặc quy ước riêng)
 
-Kho riêng tư từ mẫu fossbk-spec. Với hai người, hướng dẫn CONTRIBUTING cho phép cập nhật main. Tách thay đổi theo phân tích, tài liệu và kiểm tra. Khi chỉnh sửa sau rà soát, dùng nhánh review/<chủ-đề> và ghi thay đổi trước khi gộp.
+Nhóm sử dụng kho công khai tạo từ mẫu fossbk-spec. Theo [hướng dẫn của mẫu](https://github.com/fossbk-spec/bsds-project-template/blob/main/CONTRIBUTING.md), nhóm hai người có thể cập nhật main. Tách thay đổi theo phân tích, tài liệu và kiểm tra. Khi chỉnh sửa sau rà soát, dùng nhánh ‘review/nhan-xet’ và ghi thay đổi trước khi gộp.
 
 **Môi trường** (phiên bản Python, tệp khoá phiên bản)
 

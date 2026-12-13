@@ -18,7 +18,7 @@ Tổ hợp tuổi, nhóm dân số, giờ ngủ và bệnh hiếm có thể nh�
 
 **Riêng tư và bảo mật** (biện pháp đã thực hiện theo quy định áp dụng)
 
-Giữ kho riêng tư. Loại tệp XPT, dữ liệu cấp người, Excel, PDF của nhà xuất bản và thư viện cài đặt ra khỏi Git. Chỉ công bố trong nhóm các bảng tổng hợp cần thiết. Dùng TV1 và TV2 trong hồ sơ. Kiểm tra tự động theo mẫu chỉ là một lớp bảo vệ.
+Kho mã hiện công khai. Loại tệp XPT, dữ liệu cấp người, Excel, PDF của nhà xuất bản và thư viện cài đặt ra khỏi Git. Chỉ đưa lên GitHub bảng thống kê tổng hợp thay cho các bản ghi cá nhân. Dùng TV1 và TV2 trong hồ sơ. Kiểm tra tự động theo mẫu chỉ là một lớp bảo vệ.
 
 **Công bằng và sai lệch** (kết quả theo phân nhóm, giới hạn cỡ mẫu phân nhóm)
 
